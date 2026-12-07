@@ -20,7 +20,7 @@ Site estático (HTML + imagens). Não precisa de build.
 Vercel → Project → Settings → Domains → adicione `seudominio.com.br`
 e crie no registro.br os registros que a Vercel mostrar (A `76.76.21.21` ou CNAME `cname.vercel-dns.com`).
 
-Depois troque `https://pescada-amarela.vercel.app` pelo domínio novo em:
+Depois troque `https://pescada-amarela-one.vercel.app` pelo domínio novo em:
 `index.html` (canonical, og:url, og:image), `robots.txt` e `sitemap.xml`.
 
 ## Depois de publicar
