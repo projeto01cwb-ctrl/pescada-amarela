@@ -1,0 +1,625 @@
+{
+  "itens": [
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Ceviche da casa",
+      "descricao": "Peixe branco marinado no limão, leite de tigre, cebola roxa, pimentões e palha de batata-doce.",
+      "preco": 48,
+      "consulte": false,
+      "foto": "/img/ceviche.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Ceviche de la casa",
+        "descricao_es": "Pescado blanco marinado en lima, leche de tigre, cebolla morada, morrones y batata crocante.",
+        "nome_en": "House ceviche",
+        "descricao_en": "White fish cured in lime, tiger's milk, red onion, peppers and sweet potato straws.",
+        "nome_fr": "Ceviche maison",
+        "descricao_fr": "Poisson blanc mariné au citron vert, leche de tigre, oignon rouge, poivrons et paille de patate douce."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Ceviche tropical",
+      "descricao": "Na taça grande, com frutas, abacate, pimentões coloridos e palha crocante.",
+      "preco": 52,
+      "consulte": false,
+      "foto": "/img/ceviche-taca.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Ceviche tropical",
+        "descricao_es": "En copa grande, con frutas, palta, morrones de colores y crocante.",
+        "nome_en": "Tropical ceviche",
+        "descricao_en": "In a large glass, with fruit, avocado, colourful peppers and crispy straws.",
+        "nome_fr": "Ceviche tropical",
+        "descricao_fr": "Dans une grande coupe, avec fruits, avocat, poivrons colorés et paille croustillante."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Ostras gratinadas (6 un.)",
+      "descricao": "Ostras fresquinhas gratinadas, com pimentões e limão.",
+      "consulte": true,
+      "foto": "/img/ostras.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Ostras gratinadas (6 u.)",
+        "descricao_es": "Ostras frescas gratinadas, con morrones y lima.",
+        "nome_en": "Gratinated oysters (6 pcs)",
+        "descricao_en": "Fresh oysters au gratin, with peppers and lime.",
+        "nome_fr": "Huîtres gratinées (6 pièces)",
+        "descricao_fr": "Huîtres fraîches gratinées, poivrons et citron vert."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Camarão ao alho e óleo",
+      "descricao": "Camarões inteiros salteados com alho laminado e cebolinha.",
+      "preco": 69,
+      "consulte": false,
+      "foto": "/img/camarao-alho.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Camarones al ajillo",
+        "descricao_es": "Camarones enteros salteados con ajo laminado y cebolla de verdeo.",
+        "nome_en": "Garlic and olive oil shrimp",
+        "descricao_en": "Whole shrimp sautéed with sliced garlic and chives.",
+        "nome_fr": "Crevettes à l'ail et à l'huile d'olive",
+        "descricao_fr": "Crevettes entières sautées à l'ail émincé et à la ciboulette."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Lula à dorê",
+      "descricao": "Anéis de lula empanados e sequinhos, com limão e maionese verde da casa.",
+      "preco": 58,
+      "consulte": false,
+      "foto": "/img/lula.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Calamares fritos",
+        "descricao_es": "Aros de calamar rebozados y crujientes, con limón y mayonesa verde de la casa.",
+        "nome_en": "Fried calamari",
+        "descricao_en": "Crispy battered squid rings with lime and house green mayo.",
+        "nome_fr": "Calamars frits",
+        "descricao_fr": "Anneaux de calamar panés et croustillants, citron vert et mayonnaise verte maison."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Mariscos empanados",
+      "descricao": "Crocantes, com limão e maionese verde da casa.",
+      "preco": 42,
+      "consulte": false,
+      "foto": "/img/mariscos.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Mejillones rebozados",
+        "descricao_es": "Crocantes, con lima y mayonesa verde de la casa.",
+        "nome_en": "Breaded mussels",
+        "descricao_en": "Crispy, with lime and the house green mayo.",
+        "nome_fr": "Moules panées",
+        "descricao_fr": "Croustillantes, avec citron vert et mayonnaise verte maison."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Mandioca com bacon",
+      "descricao": "Mandioca frita com cubos de bacon crocante e maionese verde.",
+      "preco": 39,
+      "consulte": false,
+      "foto": "/img/mandioca.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Mandioca con panceta",
+        "descricao_es": "Mandioca frita con cubos de panceta crocante y mayonesa verde.",
+        "nome_en": "Cassava with bacon",
+        "descricao_en": "Fried cassava with crispy bacon cubes and green mayo.",
+        "nome_fr": "Manioc au bacon",
+        "descricao_fr": "Manioc frit, dés de bacon croustillant et mayonnaise verte."
+      }
+    },
+    {
+      "categoria": "Entradas e petiscos",
+      "nome": "Batata frita",
+      "descricao": "Porção sequinha e crocante para dividir.",
+      "preco": 28,
+      "consulte": false,
+      "foto": "/img/fritas.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Papas fritas",
+        "descricao_es": "Porción crocante para compartir.",
+        "nome_en": "French fries",
+        "descricao_en": "A crispy portion to share.",
+        "nome_fr": "Frites",
+        "descricao_fr": "Une portion bien croustillante à partager."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Peixe na folha de bananeira",
+      "descricao": "Filé grelhado com brócolis, cogumelos, pimentões, mandioca, arroz, feijão e limão.",
+      "consulte": true,
+      "foto": "/img/peixe-folha.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Pescado en hoja de banana",
+        "descricao_es": "Filet grillado con brócoli, hongos, morrones, mandioca, arroz, porotos y lima.",
+        "nome_en": "Fish in banana leaf",
+        "descricao_en": "Grilled fillet with broccoli, mushrooms, peppers, cassava, rice, beans and lime.",
+        "nome_fr": "Poisson en feuille de bananier",
+        "descricao_fr": "Filet grillé avec brocolis, champignons, poivrons, manioc, riz, haricots et citron vert."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Peixes à provençal (2 pessoas)",
+      "descricao": "Filés grelhados com tomatinhos, azeitonas, cogumelos, purê e legumes.",
+      "consulte": true,
+      "foto": "/img/peixe-provencal.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Pescados a la provenzal (2 personas)",
+        "descricao_es": "Filets grillados con tomatitos, aceitunas, hongos, puré y verduras.",
+        "nome_en": "Fish provençal (for 2)",
+        "descricao_en": "Grilled fillets with cherry tomatoes, olives, mushrooms, mash and vegetables.",
+        "nome_fr": "Poissons à la provençale (pour 2)",
+        "descricao_fr": "Filets grillés, tomates cerises, olives, champignons, purée et légumes."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Salmão ao molho de maracujá",
+      "descricao": "Salmão dourado com calda de maracujá, purê cremoso e tomatinhos confitados.",
+      "preco": 98,
+      "consulte": false,
+      "foto": "/img/salmao-maracuja.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Salmón en salsa de maracuyá",
+        "descricao_es": "Salmón dorado con salsa de maracuyá, puré cremoso y tomatitos confitados.",
+        "nome_en": "Salmon in passion fruit sauce",
+        "descricao_en": "Golden salmon with passion fruit sauce, creamy mash and confit tomatoes.",
+        "nome_fr": "Saumon sauce fruit de la passion",
+        "descricao_fr": "Saumon doré, sauce fruit de la passion, purée onctueuse et tomates cerises confites."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Salmão grelhado com legumes",
+      "descricao": "Na grelha, com batatinhas, cenoura, brócolis e tomate.",
+      "preco": 94,
+      "consulte": false,
+      "foto": "/img/salmao-grelhado.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Salmón grillado con verduras",
+        "descricao_es": "A la parrilla, con papines, zanahoria, brócoli y tomate.",
+        "nome_en": "Grilled salmon with vegetables",
+        "descricao_en": "From the grill, with baby potatoes, carrot, broccoli and tomato.",
+        "nome_fr": "Saumon grillé et légumes",
+        "descricao_fr": "Grillé, avec pommes grenaille, carottes, brocolis et tomate."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Peixe com alcaparras e purê de abóbora",
+      "descricao": "Filés dourados com alcaparras e pimenta biquinho, legumes salteados.",
+      "preco": 84,
+      "consulte": false,
+      "foto": "/img/peixe-alcaparras.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Pescado con alcaparras y puré de calabaza",
+        "descricao_es": "Filets dorados con alcaparras y ají dulce, verduras salteadas.",
+        "nome_en": "Fish with capers and pumpkin purée",
+        "descricao_en": "Golden fillets with capers and sweet peppers, sautéed vegetables.",
+        "nome_fr": "Poisson aux câpres et purée de potiron",
+        "descricao_fr": "Filets dorés aux câpres et petits piments doux, légumes sautés."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Filé de peixe com batatas sauté",
+      "descricao": "Filé dourado na manteiga, batatas coradas e cebolinha.",
+      "preco": 76,
+      "consulte": false,
+      "foto": "/img/peixe-batatas.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Filet de pescado con papas salteadas",
+        "descricao_es": "Filet dorado en manteca, papas doradas y cebolla de verdeo.",
+        "nome_en": "Fish fillet with sautéed potatoes",
+        "descricao_en": "Fillet browned in butter, golden potatoes and chives.",
+        "nome_fr": "Filet de poisson et pommes sautées",
+        "descricao_fr": "Filet doré au beurre, pommes rissolées et ciboulette."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Peixe à milanesa",
+      "descricao": "Filés empanados e crocantes com legumes e batatinhas.",
+      "preco": 72,
+      "consulte": false,
+      "foto": "/img/peixe-milanesa.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Pescado a la milanesa",
+        "descricao_es": "Filets rebozados y crocantes con verduras y papines.",
+        "nome_en": "Breaded fish fillets",
+        "descricao_en": "Crispy breaded fillets with vegetables and baby potatoes.",
+        "nome_fr": "Poisson pané",
+        "descricao_fr": "Filets panés croustillants, légumes et pommes grenaille."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Strogonoff de camarão",
+      "descricao": "Molho cremoso com camarões, arroz branco e batata chips.",
+      "consulte": true,
+      "foto": "/img/strogonoff.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Strogonoff de camarones",
+        "descricao_es": "Salsa cremosa con camarones, arroz blanco y papas chips.",
+        "nome_en": "Shrimp stroganoff",
+        "descricao_en": "Creamy sauce with shrimp, white rice and potato chips.",
+        "nome_fr": "Strogonoff de crevettes",
+        "descricao_fr": "Sauce crémeuse aux crevettes, riz blanc et chips de pommes de terre."
+      }
+    },
+    {
+      "categoria": "Carnes e clássicos",
+      "nome": "Parmegiana da casa",
+      "descricao": "Gratinada no molho de tomate, com arroz e batata frita.",
+      "preco": 79,
+      "consulte": false,
+      "foto": "/img/parmegiana.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Parmesana de la casa",
+        "descricao_es": "Gratinada en salsa de tomate, con arroz y papas fritas.",
+        "nome_en": "House parmigiana",
+        "descricao_en": "Baked in tomato sauce, with rice and fries.",
+        "nome_fr": "Parmigiana maison",
+        "descricao_fr": "Gratinée à la sauce tomate, avec riz et frites."
+      }
+    },
+    {
+      "categoria": "Carnes e clássicos",
+      "nome": "Filé ao molho de queijos",
+      "descricao": "Medalhão de filé com molho cremoso e batatinhas ao murro com ervas.",
+      "preco": 85,
+      "consulte": false,
+      "foto": "/img/file.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Lomo en salsa de quesos",
+        "descricao_es": "Medallón de lomo con salsa cremosa y papines aplastados con hierbas.",
+        "nome_en": "Beef tenderloin in cheese sauce",
+        "descricao_en": "Beef medallion with creamy sauce and smashed herb potatoes.",
+        "nome_fr": "Filet de bœuf sauce aux fromages",
+        "descricao_fr": "Médaillon de filet, sauce crémeuse et pommes écrasées aux herbes."
+      }
+    },
+    {
+      "categoria": "Carnes e clássicos",
+      "nome": "Filé gratinado com bacon",
+      "descricao": "Filé coberto de queijo derretido e bacon crocante, com batatinhas na manteiga e cebolinha.",
+      "preco": 88,
+      "consulte": false,
+      "foto": "/img/file-bacon.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Lomo gratinado con panceta",
+        "descricao_es": "Lomo cubierto de queso derretido y panceta crocante, con papines en manteca.",
+        "nome_en": "Tenderloin gratin with bacon",
+        "descricao_en": "Tenderloin topped with melted cheese and crispy bacon, with buttered baby potatoes.",
+        "nome_fr": "Filet de bœuf gratiné au bacon",
+        "descricao_fr": "Filet nappé de fromage fondu et bacon croustillant, pommes grenaille au beurre et ciboulette."
+      }
+    },
+    {
+      "categoria": "Peixes e frutos do mar",
+      "nome": "Peixe grelhado com camarões",
+      "descricao": "Filé de peixe dourado com vinagrete de ervas, legumes salteados e camarões.",
+      "consulte": true,
+      "foto": "/img/peixe-camarao.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Pescado grillado con camarones",
+        "descricao_es": "Filet de pescado dorado con vinagreta de hierbas, verduras salteadas y camarones.",
+        "nome_en": "Grilled fish with shrimp",
+        "descricao_en": "Golden fish fillet with herb vinaigrette, sautéed vegetables and shrimp.",
+        "nome_fr": "Poisson grillé aux crevettes",
+        "descricao_fr": "Filet de poisson doré, vinaigrette aux herbes, légumes sautés et crevettes."
+      }
+    },
+    {
+      "categoria": "Massas e risotos",
+      "nome": "Talharim de frutos do mar",
+      "descricao": "Massa larga com camarão, lula, mexilhão, tomatinhos e manjericão.",
+      "consulte": true,
+      "foto": "/img/talharim.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Tallarines con mariscos",
+        "descricao_es": "Pasta ancha con camarón, calamar, mejillón, tomatitos y albahaca.",
+        "nome_en": "Seafood tagliatelle",
+        "descricao_en": "Wide pasta with shrimp, squid, mussels, cherry tomatoes and basil.",
+        "nome_fr": "Tagliatelles aux fruits de mer",
+        "descricao_fr": "Pâtes larges aux crevettes, calamar, moules, tomates cerises et basilic."
+      }
+    },
+    {
+      "categoria": "Massas e risotos",
+      "nome": "Espaguete à carbonara",
+      "descricao": "Molho cremoso de ovos e queijo, bacon dourado e cebolinha.",
+      "preco": 64,
+      "consulte": false,
+      "foto": "/img/carbonara.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Espagueti a la carbonara",
+        "descricao_es": "Salsa cremosa de huevo y queso, panceta dorada y cebolla de verdeo.",
+        "nome_en": "Spaghetti carbonara",
+        "descricao_en": "Creamy egg and cheese sauce, golden bacon and chives.",
+        "nome_fr": "Spaghetti à la carbonara",
+        "descricao_fr": "Sauce crémeuse aux œufs et au fromage, bacon doré et ciboulette."
+      }
+    },
+    {
+      "categoria": "Massas e risotos",
+      "nome": "Risoto de camarão",
+      "descricao": "Cremoso, com camarão grelhado por cima e ervas crocantes.",
+      "consulte": true,
+      "foto": "/img/risoto-camarao.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Risotto de camarones",
+        "descricao_es": "Cremoso, con camarón grillado y hierbas crocantes.",
+        "nome_en": "Shrimp risotto",
+        "descricao_en": "Creamy, topped with grilled shrimp and crispy herbs.",
+        "nome_fr": "Risotto aux crevettes",
+        "descricao_fr": "Crémeux, surmonté de crevettes grillées et d'herbes croustillantes."
+      }
+    },
+    {
+      "categoria": "Massas e risotos",
+      "nome": "Risoto da casa",
+      "descricao": "Arroz arbóreo cremoso no molho da casa, com salsinha.",
+      "preco": 78,
+      "consulte": false,
+      "foto": "/img/risoto-frango.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Risotto de la casa",
+        "descricao_es": "Arroz arbóreo cremoso en salsa de la casa, con perejil.",
+        "nome_en": "House risotto",
+        "descricao_en": "Creamy arborio rice in the house sauce, with parsley.",
+        "nome_fr": "Risotto maison",
+        "descricao_fr": "Riz arborio crémeux à la sauce maison, persil."
+      }
+    },
+    {
+      "categoria": "Massas e risotos",
+      "nome": "Risoto de filé mignon",
+      "descricao": "Tiras de filé, molho escuro e lascas de parmesão.",
+      "preco": 79,
+      "consulte": false,
+      "foto": "/img/risoto-carne.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Risotto de lomo",
+        "descricao_es": "Tiras de lomo, salsa oscura y lascas de parmesano.",
+        "nome_en": "Beef tenderloin risotto",
+        "descricao_en": "Strips of tenderloin, dark sauce and parmesan shavings.",
+        "nome_fr": "Risotto au filet de bœuf",
+        "descricao_fr": "Lamelles de filet, sauce brune et copeaux de parmesan."
+      }
+    },
+    {
+      "categoria": "Sobremesas",
+      "nome": "Mousse de maracujá",
+      "descricao": "Aerada, com calda da própria fruta e sementes.",
+      "preco": 22,
+      "consulte": false,
+      "foto": "/img/mousse.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Mousse de maracuyá",
+        "descricao_es": "Aireada, con salsa de la misma fruta y semillas.",
+        "nome_en": "Passion fruit mousse",
+        "descricao_en": "Airy, with a sauce of the fruit itself and its seeds.",
+        "nome_fr": "Mousse au fruit de la passion",
+        "descricao_fr": "Aérienne, avec un coulis du fruit et ses graines."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Caipirinha de limão",
+      "descricao": "Clássica, bem gelada.",
+      "preco": 24,
+      "consulte": false,
+      "foto": "/img/caipirinha.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Caipiriña de lima",
+        "descricao_es": "Clásica, bien fría.",
+        "nome_en": "Lime caipirinha",
+        "descricao_en": "Classic, ice cold.",
+        "nome_fr": "Caipirinha au citron vert",
+        "descricao_fr": "Classique, bien glacée."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Gin tônica cítrica",
+      "descricao": "Laranja, especiarias e muito gelo na taça.",
+      "preco": 34,
+      "consulte": false,
+      "foto": "/img/caipi-gin.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Gin tonic cítrico",
+        "descricao_es": "Naranja, especias y mucho hielo en copa.",
+        "nome_en": "Citrus gin and tonic",
+        "descricao_en": "Orange, spices and plenty of ice.",
+        "nome_fr": "Gin tonic aux agrumes",
+        "descricao_fr": "Orange, épices et beaucoup de glace."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Gin de hortelã",
+      "descricao": "Refrescante, com hortelã fresca e limão.",
+      "preco": 30,
+      "consulte": false,
+      "foto": "/img/mojito.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Gin con menta",
+        "descricao_es": "Refrescante, con menta fresca y lima.",
+        "nome_en": "Mint gin",
+        "descricao_en": "Refreshing, with fresh mint and lime.",
+        "nome_fr": "Gin à la menthe",
+        "descricao_fr": "Rafraîchissant, menthe fraîche et citron vert."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Gin tônica de limão",
+      "descricao": "Rodelas de limão-siciliano e alecrim na taça.",
+      "preco": 32,
+      "consulte": false,
+      "foto": "/img/gin-limao.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Gin tonic de limón",
+        "descricao_es": "Rodajas de limón y romero en copa.",
+        "nome_en": "Lemon gin and tonic",
+        "descricao_en": "Lemon slices and rosemary in the glass.",
+        "nome_fr": "Gin tonic au citron",
+        "descricao_fr": "Rondelles de citron et romarin dans le verre."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Lagoa azul",
+      "descricao": "Drink azul com hortelã, cítrico e bem gelado.",
+      "preco": 29,
+      "consulte": false,
+      "foto": "/img/lagoa-azul.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Laguna azul",
+        "descricao_es": "Trago azul con menta, cítrico y bien frío.",
+        "nome_en": "Blue lagoon",
+        "descricao_en": "A blue cocktail with mint, citrusy and ice cold.",
+        "nome_fr": "Lagon bleu",
+        "descricao_fr": "Cocktail bleu à la menthe, acidulé et bien glacé."
+      }
+    },
+    {
+      "categoria": "Drinks",
+      "nome": "Drink flor de limão",
+      "descricao": "Batido de limão com a casca em flor como decoração.",
+      "preco": 26,
+      "consulte": false,
+      "foto": "/img/limao-flor.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Trago flor de lima",
+        "descricao_es": "Batido de lima decorado con la cáscara en flor.",
+        "nome_en": "Lime flower cocktail",
+        "descricao_en": "Shaken lime with the peel shaped as a flower.",
+        "nome_fr": "Cocktail fleur de citron",
+        "descricao_fr": "Citron vert shaké, zeste taillé en fleur."
+      }
+    },
+    {
+      "categoria": "Sem álcool",
+      "nome": "Soda italiana de frutas vermelhas",
+      "descricao": "Com morango e gás.",
+      "preco": 18,
+      "consulte": false,
+      "foto": "/img/soda.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Soda italiana de frutos rojos",
+        "descricao_es": "Con frutilla y gas.",
+        "nome_en": "Red berry Italian soda",
+        "descricao_en": "With strawberry and soda.",
+        "nome_fr": "Soda italien aux fruits rouges",
+        "descricao_fr": "À la fraise, pétillant."
+      }
+    },
+    {
+      "categoria": "Sem álcool",
+      "nome": "Suco de laranja natural",
+      "descricao": "Feito na hora.",
+      "preco": 14,
+      "consulte": false,
+      "foto": "/img/suco.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Jugo de naranja natural",
+        "descricao_es": "Exprimido en el momento.",
+        "nome_en": "Fresh orange juice",
+        "descricao_en": "Squeezed to order.",
+        "nome_fr": "Jus d'orange pressé",
+        "descricao_fr": "Pressé minute."
+      }
+    },
+    {
+      "categoria": "Cervejas e vinhos",
+      "nome": "IPA artesanal de maracujá 600 ml",
+      "descricao": "Cerveja puro malte servida no balde com gelo.",
+      "preco": 32,
+      "consulte": false,
+      "foto": "/img/ipa.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "IPA artesanal de maracuyá 600 ml",
+        "descricao_es": "Cerveza pura malta servida en balde con hielo.",
+        "nome_en": "Passion fruit craft IPA 600 ml",
+        "descricao_en": "Pure malt beer served in an ice bucket.",
+        "nome_fr": "IPA artisanale au fruit de la passion 600 ml",
+        "descricao_fr": "Bière pur malt servie dans un seau à glace."
+      }
+    },
+    {
+      "categoria": "Cervejas e vinhos",
+      "nome": "Cerveja long neck",
+      "descricao": "Várias marcas, sempre gelada.",
+      "preco": 14,
+      "consulte": false,
+      "foto": "/img/longneck.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Cerveza long neck",
+        "descricao_es": "Varias marcas, siempre fría.",
+        "nome_en": "Long neck beer",
+        "descricao_en": "Several brands, always cold.",
+        "nome_fr": "Bière long neck",
+        "descricao_fr": "Plusieurs marques, toujours bien fraîche."
+      }
+    },
+    {
+      "categoria": "Cervejas e vinhos",
+      "nome": "Vinho branco (garrafa)",
+      "descricao": "Servido no balde de gelo. Pergunte pela carta da casa.",
+      "consulte": true,
+      "foto": "/img/vinho.webp",
+      "ativo": true,
+      "traducoes": {
+        "nome_es": "Vino blanco (botella)",
+        "descricao_es": "Servido en balde con hielo. Preguntá por la carta de la casa.",
+        "nome_en": "White wine (bottle)",
+        "descricao_en": "Served in an ice bucket. Ask for the house wine list.",
+        "nome_fr": "Vin blanc (bouteille)",
+        "descricao_fr": "Servi dans un seau à glace. Demandez la carte des vins."
+      }
+    }
+  ]
+}

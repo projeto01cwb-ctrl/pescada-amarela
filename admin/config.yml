@@ -1,0 +1,99 @@
+# Painel do Pescada Amarela (Sveltia CMS)
+# Cada "Salvar" grava no GitHub e o site mostra a mudança em 1 a 2 minutos.
+backend:
+  name: github
+  repo: projeto01cwb-ctrl/pescada-amarela
+  branch: main
+  commit_messages:
+    update: "Painel: atualiza {{collection}} {{slug}}"
+    uploadMedia: "Painel: envia foto {{path}}"
+    deleteMedia: "Painel: remove foto {{path}}"
+
+site_url: https://pescada-amarela-one.vercel.app
+display_url: https://pescada-amarela-one.vercel.app
+logo_url: /img/logo.webp
+media_folder: uploads
+public_folder: /uploads
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 1600
+          height: 1600
+
+collections:
+  - name: cardapio
+    label: Cardápio
+    description: Pratos e bebidas do site. A ordem da lista é a ordem no site.
+    files:
+      - name: menu
+        label: Pratos e bebidas
+        file: data/menu.json
+        fields:
+          - name: itens
+            label: Itens do cardápio
+            label_singular: Item
+            widget: list
+            summary: "{{fields.nome}} · {{fields.categoria}}"
+            add_to_top: false
+            fields:
+              - name: categoria
+                label: Categoria
+                widget: select
+                options:
+                  - "Entradas e petiscos"
+                  - "Peixes e frutos do mar"
+                  - "Carnes e clássicos"
+                  - "Massas e risotos"
+                  - "Sobremesas"
+                  - "Drinks"
+                  - "Cervejas e vinhos"
+                  - "Sem álcool"
+              - name: nome
+                label: Nome do prato
+                widget: string
+              - name: descricao
+                label: Descrição
+                widget: text
+                required: false
+              - name: preco
+                label: Preço (R$)
+                hint: "Só o número, ex.: 59.90. Deixe vazio para mostrar Consulte."
+                widget: number
+                value_type: float
+                min: 0
+                step: 0.5
+                required: false
+              - name: consulte
+                label: Mostrar "Consulte" no lugar do preço
+                widget: boolean
+                default: false
+                required: false
+              - name: foto
+                label: Foto
+                hint: "Foto em pé (vertical) fica melhor. O painel converte para WebP."
+                widget: image
+                required: false
+              - name: ativo
+                label: Aparece no site
+                widget: boolean
+                default: true
+                required: false
+              - name: traducoes
+                label: Traduções (opcional)
+                hint: "Se deixar vazio, o prato aparece em português nos outros idiomas."
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - {name: nome_es, label: Nome em espanhol, widget: string, required: false}
+                  - {name: descricao_es, label: Descrição em espanhol, widget: text, required: false}
+                  - {name: nome_en, label: Nome em inglês, widget: string, required: false}
+                  - {name: descricao_en, label: Descrição em inglês, widget: text, required: false}
+                  - {name: nome_fr, label: Nome em francês, widget: string, required: false}
+                  - {name: descricao_fr, label: Descrição em francês, widget: text, required: false}
