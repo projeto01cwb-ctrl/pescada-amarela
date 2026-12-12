@@ -6,7 +6,7 @@
       "descricao": "Pães artesanais crocantes com mozzarella de búfala, tomates confitados, manjericão fresco e azeite extravirgem.",
       "preco": 48,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bruschetta.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Bruschetta caprese (4 unidades)",
@@ -57,7 +57,7 @@
       "descricao": "Bolinhos artesanais de camarão, crocantes por fora e macios por dentro.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bolinho.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Croquetas de camarón (6 unidades)",
@@ -74,7 +74,7 @@
       "descricao": "Bolinhos de peixe artesanais, dourados e crocantes por fora, macios e bem temperados por dentro.",
       "preco": 34,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bolinho.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Croquetas de pescado (6 unidades)",
@@ -108,7 +108,7 @@
       "descricao": "Mariscos frescos do litoral marinados em vinagrete artesanal de tomate, cebola roxa, ervas frescas, azeite e limão.",
       "preco": 82,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-marisco.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Mejillones a la vinagreta (200 g)",
@@ -125,7 +125,7 @@
       "descricao": "Alface americana crocante, cubos de peito de frango grelhado, croutons artesanais e molho Caesar.",
       "preco": 62,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-salada.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Ensalada César",
@@ -142,7 +142,7 @@
       "descricao": "Folhas verdes com camarão, lula, marisco e polvo salteados, tomate-cereja e lâminas de cebola roxa.",
       "preco": 86,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-salada.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Ensalada de mariscos",
@@ -176,7 +176,7 @@
       "descricao": "Batata frita sequinha com cobertura de cheddar cremoso, bacon crocante e cheiro-verde.",
       "preco": 86,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-fritas.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Papas con cheddar y bacon (600 g)",
@@ -193,7 +193,7 @@
       "descricao": "Cebolas empanadas e fritas até ficarem crocantes.",
       "preco": 62,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-onion.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Aros de cebolla (400 g)",
@@ -210,7 +210,7 @@
       "descricao": "Marinado com ervas finas e frito no ponto certo, bem crocante.",
       "preco": 74,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-frango.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Pollo frito con salsa de hierbas (500 g)",
@@ -227,7 +227,7 @@
       "descricao": "Tiras de alcatra salteadas com cebola dourada, acompanha farofa da casa.",
       "preco": 120,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bife.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Cuadril a la plancha (400 g)",
@@ -244,7 +244,7 @@
       "descricao": "Filé mignon salteado com cebola dourada e ervas, acompanha farofa especial da casa.",
       "preco": 186,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bife.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Lomo a la plancha (400 g)",
@@ -278,7 +278,7 @@
       "descricao": "Camarões temperados no limão, alho e ervas, empanados no panko. Acompanha molho tártaro.",
       "preco": 128,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-camarao.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Camarones apanados (400 g)",
@@ -329,7 +329,7 @@
       "descricao": "Para dividir: 600 g de cortes grelhados na hora, farofa artesanal, torradas, batata frita e onion rings (400 g).",
       "preco": 316,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-combinado.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Plancha noble de la estancia",
@@ -346,7 +346,7 @@
       "descricao": "Camarões, anéis de lula e lascas de peixe branco à milanesa (600 g), batata frita e onion rings (400 g).",
       "preco": 332,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-combinado.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Banquete del mar",
@@ -397,7 +397,7 @@
       "descricao": "Peito de frango grelhado em molho bechamel artesanal com noz-moscada. Com arroz e fritas.",
       "preco": 164,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-pratofeito.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Pollo con salsa bechamel del chef (400 g)",
@@ -414,7 +414,7 @@
       "descricao": "Costela bovina assada lentamente, macia e suculenta. Com arroz, farofa da casa e batata frita.",
       "preco": 246,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bife.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Costilla asada (500 g)",
@@ -431,7 +431,7 @@
       "descricao": "Picanha macia selada ao ponto. Com arroz, farofa crocante da casa e batata frita.",
       "preco": 232,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-bife.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Picaña a la parrilla (450 g)",
@@ -584,7 +584,7 @@
       "descricao": "Camarões em molho cremoso de quatro queijos. Com arroz branco e batata palha.",
       "preco": 238,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-camarao.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Camarones a los cuatro quesos (400 g)",
@@ -686,7 +686,7 @@
       "descricao": "Penne al dente com molho à escolha: funghi (cogumelos no vinho) ou quatro queijos.",
       "preco": 78,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-massa.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Penne (300 g)",
@@ -703,7 +703,7 @@
       "descricao": "Massa artesanal de batata rosa e inglesa, leve e macia. Molho funghi ou quatro queijos.",
       "preco": 82,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-massa.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Ñoquis (300 g)",
@@ -720,7 +720,7 @@
       "descricao": "Arroz, feijão, batata frita, bife de alcatra e salada.",
       "preco": 58,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-pratofeito.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Brasileirinho (600 g)",
@@ -737,7 +737,7 @@
       "descricao": "Arroz, feijão, batata frita, milanesa a caballo e salada.",
       "preco": 68,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-pratofeito.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Los Hermanos (600 g)",
@@ -754,7 +754,7 @@
       "descricao": "Arroz, feijão, batata frita, bife de alcatra e salada.",
       "preco": 46,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-pratofeito.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Kids (450 g)",
@@ -771,7 +771,7 @@
       "descricao": "Creme gelado de baunilha com casquinha crocante de açúcar demerara caramelizado.",
       "preco": 32,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-brulee.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Crème brûlée de la casa",
@@ -788,7 +788,7 @@
       "descricao": "Bolinho quente de chocolate com recheio cremoso, sorvete e farofa doce de amendoim.",
       "preco": 42,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-doce.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Petit gâteau de la casa",
@@ -822,7 +822,7 @@
       "descricao": "",
       "preco": 6,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-agua.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Agua mineral sin gas",
@@ -839,7 +839,7 @@
       "descricao": "",
       "preco": 6,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-agua.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Agua mineral con gas",
@@ -856,7 +856,7 @@
       "descricao": "Coca, Fanta laranja, Fanta uva, Guaraná e Sprite.",
       "preco": 8.8,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-lata.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Gaseosa en lata",
@@ -890,7 +890,7 @@
       "descricao": "Uva, maracujá, manga, goiaba e pêssego.",
       "preco": 14,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-lata.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Jugos Del Valle en lata",
@@ -907,7 +907,7 @@
       "descricao": "",
       "preco": 15,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-energetico.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Energizante Baly 250 ml",
@@ -924,7 +924,7 @@
       "descricao": "",
       "preco": 25,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-energetico.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Red Bull 250 ml",
@@ -958,7 +958,7 @@
       "descricao": "",
       "preco": 16,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Corona Extra long neck",
@@ -975,7 +975,7 @@
       "descricao": "",
       "preco": 12,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Amstel sin gluten long neck",
@@ -992,7 +992,7 @@
       "descricao": "",
       "preco": 20,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Brahma 600 ml",
@@ -1009,7 +1009,7 @@
       "descricao": "",
       "preco": 20,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Antarctica Azul 600 ml",
@@ -1026,7 +1026,7 @@
       "descricao": "",
       "preco": 22,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Antarctica Original 600 ml",
@@ -1043,7 +1043,7 @@
       "descricao": "",
       "preco": 24,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Stella Artois 600 ml",
@@ -1060,7 +1060,7 @@
       "descricao": "",
       "preco": 24,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Heineken 600 ml",
@@ -1077,7 +1077,7 @@
       "descricao": "Artesanal.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Baden Baden Weiss 600 ml",
@@ -1094,7 +1094,7 @@
       "descricao": "Artesanal.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Baden Baden Witbier 600 ml",
@@ -1111,7 +1111,7 @@
       "descricao": "Artesanal.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Baden Baden Trigo 600 ml",
@@ -1145,7 +1145,7 @@
       "descricao": "Artesanal.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Colorado India Pale Ale 600 ml",
@@ -1162,7 +1162,7 @@
       "descricao": "Artesanal.",
       "preco": 38,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-cerveja.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Bierbaum IPA 600 ml",
@@ -1196,7 +1196,7 @@
       "descricao": "",
       "preco": 26,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-morango.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Caipiriña de frutilla con cachaça (300 ml)",
@@ -1213,7 +1213,7 @@
       "descricao": "",
       "preco": 30,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-caipirinha.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Caipiroska de lima con vodka Smirnoff (300 ml)",
@@ -1230,7 +1230,7 @@
       "descricao": "",
       "preco": 32,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-morango.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Caipiroska de frutilla con vodka Smirnoff (300 ml)",
@@ -1281,7 +1281,7 @@
       "descricao": "Gin Tanqueray, morango, hibisco e água tônica.",
       "preco": 36,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-gin.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Gin frutos rojos",
@@ -1298,7 +1298,7 @@
       "descricao": "Gin Tanqueray, maracujá fresco, manjericão e água tônica.",
       "preco": 34,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-gin.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Gin maracuyá y albahaca",
@@ -1315,7 +1315,7 @@
       "descricao": "",
       "preco": 28,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-drink.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Fernet con Coca (300 ml)",
@@ -1332,7 +1332,7 @@
       "descricao": "",
       "preco": 22,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-drink.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Campari (medida)",
@@ -1349,7 +1349,7 @@
       "descricao": "",
       "preco": 6,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Cachaça Velho Barreiro (medida)",
@@ -1366,7 +1366,7 @@
       "descricao": "",
       "preco": 12,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Cachaça Ypióca Oro (medida)",
@@ -1383,7 +1383,7 @@
       "descricao": "",
       "preco": 22,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Cachaça Salinas Tradicional (medida)",
@@ -1400,7 +1400,7 @@
       "descricao": "",
       "preco": 22,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Cachaça Salinas Cristalina (medida)",
@@ -1417,7 +1417,7 @@
       "descricao": "",
       "preco": 18,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Vodka Smirnoff (medida)",
@@ -1434,7 +1434,7 @@
       "descricao": "",
       "preco": 28,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Tequila José Cuervo Oro (medida)",
@@ -1451,7 +1451,7 @@
       "descricao": "",
       "preco": 26,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Tequila José Cuervo Silver (medida)",
@@ -1468,7 +1468,7 @@
       "descricao": "",
       "preco": 25,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Whisky Ballantine's (medida)",
@@ -1485,7 +1485,7 @@
       "descricao": "",
       "preco": 30,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Whisky Jack Daniel's Tennessee (medida)",
@@ -1502,7 +1502,7 @@
       "descricao": "",
       "preco": 35,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Whisky Jack Daniel's Gentleman Jack (medida)",
@@ -1519,7 +1519,7 @@
       "descricao": "",
       "preco": 28,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Whisky Johnnie Walker Red Label (medida)",
@@ -1536,7 +1536,7 @@
       "descricao": "",
       "preco": 32,
       "consulte": false,
-      "foto": "",
+      "foto": "/img/il-dose.webp",
       "ativo": true,
       "traducoes": {
         "nome_es": "Whisky Chivas Regal 12 años (medida)",
