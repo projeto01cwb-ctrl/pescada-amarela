@@ -46,14 +46,17 @@ collections:
                 label: Categoria
                 widget: select
                 options:
-                  - "Entradas e petiscos"
-                  - "Peixes e frutos do mar"
-                  - "Carnes e clássicos"
+                  - "Entradas e saladas"
+                  - "Porções"
+                  - "Carnes (para 2)"
+                  - "Pratos do mar (para 2)"
                   - "Massas e risotos"
+                  - "Pratos prontos"
                   - "Sobremesas"
-                  - "Drinks"
-                  - "Cervejas e vinhos"
-                  - "Sem álcool"
+                  - "Bebidas sem álcool"
+                  - "Cervejas"
+                  - "Caipirinhas e drinks"
+                  - "Doses"
               - name: nome
                 label: Nome do prato
                 widget: string
